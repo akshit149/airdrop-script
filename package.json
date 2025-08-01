@@ -1,0 +1,20 @@
+{
+  "name": "script-",
+  "version": "1.0.0",
+  "main": "testAirdrop.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "csv-parse": "^6.1.0",
+    "csv-parser": "^3.2.0",
+    "dotenv": "^17.2.1",
+    "ethers": "^6.13.2",
+    "fs": "^0.0.1-security",
+    "web3": "^4.16.0"
+  },
+  "description": ""
+}
